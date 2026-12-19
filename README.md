@@ -12,4 +12,4 @@ Posts:
 ![rank](https://make.fun/badge/boost-x-daily-20261218-2000/niurou522/boost-x/rank.svg)
 ![reward](https://make.fun/badge/boost-x-daily-20261218-2000/niurou522/boost-x/reward.svg)
 
-Bounty: https://make.fun/bounty/boost-x-daily-20261218-2000
+[make.fun bounty](https://make.fun/bounty/boost-x-daily-20261218-2000)
